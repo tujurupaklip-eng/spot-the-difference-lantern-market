@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spot the Difference — Lantern Market</title>
+<link rel="stylesheet" href="./src/styles.css">
+</head>
+<body>
+<main id="app">
+  <header id="hud">
+    <div class="hud-left">
+      <h1>Spot the Difference</h1>
+      <p id="level-name" class="level-name">Lantern Market</p>
+    </div>
+    <div class="hud-mid">
+      <div id="counter" class="counter">0 of 8 found · 8 remain</div>
+      <div class="bar-wrap"><div id="timer-bar" class="bar-fill"></div></div>
+      <div id="timer-text" class="timer-text">1:30</div>
+    </div>
+    <div class="hud-right">
+      <div id="score" class="score">Score 0</div>
+      <div class="buttons">
+        <button id="hint-btn" type="button">Hint (3)</button>
+        <button id="restart-btn" type="button">Restart</button>
+        <button id="sound-btn" type="button">Sound: on</button>
+      </div>
+    </div>
+  </header>
+
+  <nav id="level-tabs" aria-label="Choose a scene"></nav>
+
+  <section id="stage" aria-label="Two nearly identical pictures. Click a difference in either picture.">
+    <canvas id="panel-a" width="640" height="480"></canvas>
+    <canvas id="panel-b" width="640" height="480"></canvas>
+    <div id="banner" hidden>
+      <p id="banner-title">Scene complete!</p>
+      <p id="banner-text"></p>
+      <button id="next-btn" type="button">Next scene</button>
+    </div>
+  </section>
+
+  <p id="message" role="status" aria-live="polite">Click a difference in either picture. Wrong clicks cost 3 seconds.</p>
+  <p class="keys">Keyboard: <kbd>H</kbd> hint · <kbd>R</kbd> restart · <kbd>M</kbd> sound · <kbd>1</kbd>–<kbd>3</kbd> scene</p>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
